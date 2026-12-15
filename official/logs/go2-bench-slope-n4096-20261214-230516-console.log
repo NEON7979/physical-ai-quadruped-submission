@@ -1,0 +1,284 @@
+[38;5;226m[Genesis] [23:05:25] [WARNING] Mesh is not watertight. Falling back to convex hull for estimating inertial properties.[0m
+[38;5;226m[Genesis] [23:05:25] [WARNING] Mesh is not watertight. Skipping the refinement of its SDF grid to its walls.[0m
+[38;5;226m[Genesis] [23:05:27] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Could not find git repository in $HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/rsl_rl/__init__.py. Skipping.
+################################################################################
+[1m                            Learning iteration 0/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 98304 
+                       Steps per second: 23613 
+                        Collection time: 3.469s 
+                          Learning time: 0.694s 
+                        Mean value loss: 0.0088
+                    Mean surrogate loss: -0.0035
+                      Mean entropy loss: 17.0426
+                            Mean reward: -0.20
+                    Mean episode length: 21.99
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0028
+      Mean episode rew_tracking_ang_vel: 0.0019
+             Mean episode rew_lin_vel_z: -0.0045
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0014
+    Mean episode rew_similar_to_default: -0.0017
+--------------------------------------------------------------------------------
+                         Iteration time: 4.16s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:00:37
+
+################################################################################
+[1m                            Learning iteration 1/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 196608 
+                       Steps per second: 222318 
+                        Collection time: 0.294s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0014
+                    Mean surrogate loss: -0.0082
+                      Mean entropy loss: 17.0341
+                            Mean reward: -0.21
+                    Mean episode length: 28.01
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0040
+      Mean episode rew_tracking_ang_vel: 0.0034
+             Mean episode rew_lin_vel_z: -0.0062
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0030
+    Mean episode rew_similar_to_default: -0.0048
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:00:18
+
+################################################################################
+[1m                            Learning iteration 2/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 294912 
+                       Steps per second: 277623 
+                        Collection time: 0.211s 
+                          Learning time: 0.143s 
+                        Mean value loss: 0.0013
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 17.0162
+                            Mean reward: -0.18
+                    Mean episode length: 24.23
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0035
+             Mean episode rew_lin_vel_z: -0.0061
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0031
+    Mean episode rew_similar_to_default: -0.0048
+--------------------------------------------------------------------------------
+                         Iteration time: 0.35s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:00:11
+
+################################################################################
+[1m                            Learning iteration 3/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 393216 
+                       Steps per second: 200621 
+                        Collection time: 0.335s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.0012
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: 17.0119
+                            Mean reward: -0.18
+                    Mean episode length: 26.17
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0034
+             Mean episode rew_lin_vel_z: -0.0058
+           Mean episode rew_base_height: -0.0036
+           Mean episode rew_action_rate: -0.0029
+    Mean episode rew_similar_to_default: -0.0044
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:00:08
+
+################################################################################
+[1m                            Learning iteration 4/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 491520 
+                       Steps per second: 202501 
+                        Collection time: 0.306s 
+                          Learning time: 0.179s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: 17.0081
+                            Mean reward: -0.14
+                    Mean episode length: 22.27
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0033
+             Mean episode rew_lin_vel_z: -0.0055
+           Mean episode rew_base_height: -0.0033
+           Mean episode rew_action_rate: -0.0027
+    Mean episode rew_similar_to_default: -0.0039
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:00:05
+
+################################################################################
+[1m                            Learning iteration 5/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 589824 
+                       Steps per second: 226694 
+                        Collection time: 0.280s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0010
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: 16.9949
+                            Mean reward: -0.12
+                    Mean episode length: 20.09
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0030
+             Mean episode rew_lin_vel_z: -0.0053
+           Mean episode rew_base_height: -0.0031
+           Mean episode rew_action_rate: -0.0024
+    Mean episode rew_similar_to_default: -0.0033
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:00:04
+
+################################################################################
+[1m                            Learning iteration 6/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 688128 
+                       Steps per second: 258778 
+                        Collection time: 0.238s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0141
+                      Mean entropy loss: 16.9850
+                            Mean reward: -0.11
+                    Mean episode length: 16.93
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0028
+             Mean episode rew_lin_vel_z: -0.0051
+           Mean episode rew_base_height: -0.0029
+           Mean episode rew_action_rate: -0.0021
+    Mean episode rew_similar_to_default: -0.0028
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:00:02
+
+################################################################################
+[1m                            Learning iteration 7/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 786432 
+                       Steps per second: 235346 
+                        Collection time: 0.258s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: 16.9786
+                            Mean reward: -0.09
+                    Mean episode length: 14.67
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0026
+             Mean episode rew_lin_vel_z: -0.0050
+           Mean episode rew_base_height: -0.0028
+           Mean episode rew_action_rate: -0.0019
+    Mean episode rew_similar_to_default: -0.0023
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:00:01
+
+################################################################################
+[1m                            Learning iteration 8/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 884736 
+                       Steps per second: 249064 
+                        Collection time: 0.257s 
+                          Learning time: 0.137s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: 16.9752
+                            Mean reward: -0.08
+                    Mean episode length: 14.11
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0023
+             Mean episode rew_lin_vel_z: -0.0048
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0017
+    Mean episode rew_similar_to_default: -0.0019
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:00:00
+
+################################################################################
+[1m                            Learning iteration 9/10                             [0m 
+
+                               Run name: go2-bench-slope-n4096-20261214-230516
+                            Total steps: 983040 
+                       Steps per second: 244814 
+                        Collection time: 0.235s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 16.9666
+                            Mean reward: -0.08
+                    Mean episode length: 13.20
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0021
+             Mean episode rew_lin_vel_z: -0.0046
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0015
+    Mean episode rew_similar_to_default: -0.0017
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:00:00
+

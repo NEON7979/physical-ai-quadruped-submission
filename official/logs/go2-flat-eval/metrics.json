@@ -1,0 +1,20 @@
+{
+  "checkpoint": "logs/go2-flat/model_100.pt",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "duration_s": 20.0,
+  "steps": 1000,
+  "command_body_vx_m_s": [
+    0.5,
+    0.5
+  ],
+  "mean_body_vx_m_s": 0.5186695742084114,
+  "steady_mean_body_vx_m_s": 0.5258708365427123,
+  "forward_world_x_m_excluding_reset_steps": 10.321901321411133,
+  "mean_world_vx_m_s_including_reset_time": 0.5160950660705567,
+  "max_abs_roll_deg": 2.429098606109619,
+  "max_abs_pitch_deg": 5.329856872558594,
+  "resets": 0,
+  "timeouts": 0,
+  "falls_by_tilt_limit": 0,
+  "other_resets": 0
+}

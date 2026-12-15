@@ -1,0 +1,20 @@
+{
+  "checkpoint": "logs/go2-smoke-cuda/model_1.pt",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "duration_s": 1.0,
+  "steps": 50,
+  "command_body_vx_m_s": [
+    0.5,
+    0.5
+  ],
+  "mean_body_vx_m_s": -0.05712135992050751,
+  "steady_mean_body_vx_m_s": null,
+  "forward_world_x_m_excluding_reset_steps": -0.05782758817076683,
+  "mean_world_vx_m_s_including_reset_time": -0.05782758817076683,
+  "max_abs_roll_deg": 2.1749117374420166,
+  "max_abs_pitch_deg": 8.313498497009277,
+  "resets": 0,
+  "timeouts": 0,
+  "falls_by_tilt_limit": 0,
+  "other_resets": 0
+}

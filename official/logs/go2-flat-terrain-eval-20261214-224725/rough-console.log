@@ -1,0 +1,85 @@
+[38;5;226m[Genesis] [22:49:21] [WARNING] Mesh is not watertight. Falling back to convex hull for estimating inertial properties.[0m
+[38;5;226m[Genesis] [22:49:21] [WARNING] Mesh is not watertight. Skipping the refinement of its SDF grid to its walls.[0m
+[38;5;226m[Genesis] [22:49:22] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+{
+  "checkpoint": "logs/go2-flat/model_100.pt",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "evaluation_seed": 1,
+  "terrain": {
+    "kind": "rough",
+    "slope_deg": 5.0,
+    "rough_amplitude_m": 0.02,
+    "seed": 1
+  },
+  "terrain_grid_m": 0.1,
+  "terrain_bounds_xy_m": [
+    [
+      -3.0,
+      18.0
+    ],
+    [
+      -5.0,
+      5.0
+    ]
+  ],
+  "terrain_edge_margin_m": 0.6,
+  "rough_wavelength_m": [
+    0.85,
+    1.8
+  ],
+  "max_collision_pairs": 64,
+  "tilt_limits_deg": [
+    10,
+    10
+  ],
+  "duration_s": 20.0,
+  "steps": 1000,
+  "command_body_vx_m_s": 0.5,
+  "mean_body_vx_m_s": 0.5163017700062419,
+  "mean_body_vx_error_m_s": 0.01630177000624189,
+  "body_vx_mae_m_s": 0.050677534545836386,
+  "steady_mean_body_vx_m_s": 0.5192978831132253,
+  "forward_world_x_m": 10.301352500915527,
+  "mean_world_vx_m_s_including_reset_time": 0.5150676250457764,
+  "mean_terrain_forward_v_m_s": 0.5152651028167583,
+  "max_abs_roll_deg": 2.7182674407958984,
+  "max_abs_pitch_deg": 5.886518478393555,
+  "max_abs_terrain_relative_roll_deg": 2.7182674407958984,
+  "max_abs_terrain_relative_pitch_deg": 5.886518478393555,
+  "resets": 0,
+  "timeouts": 0,
+  "falls_by_tilt_limit": 0,
+  "other_resets": 0,
+  "terrain_edge_resets": 0,
+  "scene_error_resets": 0
+}

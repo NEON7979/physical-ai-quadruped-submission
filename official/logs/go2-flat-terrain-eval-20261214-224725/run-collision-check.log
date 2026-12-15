@@ -1,0 +1,5 @@
+usage: go2_train.py [-h] [-e EXP_NAME] [-b NUM_ENVS]
+                    [--max-iterations MAX_ITERATIONS] [--seed SEED]
+                    [--terrain {flat,slope,rough}] [--slope-deg SLOPE_DEG]
+                    [--rough-amplitude METERS] [--terrain-seed TERRAIN_SEED]
+go2_train.py: error: Run already exists: logs/go2-flat. Choose a new experiment name.

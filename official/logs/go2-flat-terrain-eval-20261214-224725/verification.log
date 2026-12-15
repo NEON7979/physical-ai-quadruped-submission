@@ -1,0 +1,17 @@
+flat: 1000 CSV rows, metrics independently recomputed, 500 H.264 frames decoded at 960x540 / 25 fps
+slope: 1000 CSV rows, metrics independently recomputed, 500 H.264 frames decoded at 960x540 / 25 fps
+rough: 1000 CSV rows, metrics independently recomputed, 500 H.264 frames decoded at 960x540 / 25 fps
+logs/go2-flat-eval-60s/telemetry.csv: OK
+logs/go2-flat-eval-60s/metrics.json: OK
+logs/go2-flat-eval/telemetry.csv: OK
+logs/go2-flat/cfgs.pkl: OK
+logs/go2-flat-eval/walk.mp4: OK
+logs/go2-flat/model_0.pt: OK
+logs/go2-flat/model_100.pt: OK
+logs/go2-flat-eval/metrics.json: OK
+logs/go2-flat/events.out.tfevents.1797254278.<host>.40112.0: OK
+Fresh upstream v1.5.0 files: patch applied and all three files matched.
+Both 8-environment PPO smoke runs: two iterations and final checkpoint verified.
+20.04 s slope diagnostic: pre-reset speed, terminal movement, and post-reset displacement verified.
+Existing training output name: command rejected before opening the run directory.
+Video framing reviewed at frames 1, 250 and 500 for all three trials.

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "$HOME/projects/physical-ai-quadruped-genesis/upstream/examples/locomotion/go2_train.py", line 176, in <module>
+    main()
+  File "$HOME/projects/physical-ai-quadruped-genesis/upstream/examples/locomotion/go2_train.py", line 164, in main
+    gs.init(backend=gs.gpu, precision="32", logging_level="warning", seed=args.seed, performance_mode=True)
+  File "$HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/genesis/__init__.py", line 333, in init
+    qd.init(
+  File "$HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/quadrants/lang/misc.py", line 473, in init
+    cfg.arch = adaptive_arch_select(arch, enable_fallback)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/quadrants/lang/misc.py", line 819, in adaptive_arch_select
+    raise RuntimeError(f"Arch={arch} is not supported")
+RuntimeError: Arch=[Arch.cuda] is not supported
+
+[38;5;9m[Genesis] [22:15:24] [ERROR] RuntimeError: Arch=[Arch.cuda] is not supported[0m

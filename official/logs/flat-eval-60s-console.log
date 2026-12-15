@@ -1,0 +1,51 @@
+[38;5;226m[Genesis] [22:19:31] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+{
+  "checkpoint": "logs/go2-flat/model_100.pt",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "duration_s": 60.0,
+  "steps": 3000,
+  "command_body_vx_m_s": [
+    0.5,
+    0.5
+  ],
+  "mean_body_vx_m_s": 0.5183397272699602,
+  "steady_mean_body_vx_m_s": 0.5205632277551415,
+  "forward_world_x_m_excluding_reset_steps": 30.94622230529785,
+  "mean_world_vx_m_s_including_reset_time": 0.5157703717549642,
+  "max_abs_roll_deg": 2.429098606109619,
+  "max_abs_pitch_deg": 5.329856872558594,
+  "resets": 2,
+  "timeouts": 2,
+  "falls_by_tilt_limit": 0,
+  "other_resets": 0
+}

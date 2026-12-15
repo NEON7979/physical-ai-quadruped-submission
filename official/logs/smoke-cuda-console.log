@@ -1,0 +1,82 @@
+[38;5;226m[Genesis] [22:16:11] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Could not find git repository in $HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/rsl_rl/__init__.py. Skipping.
+################################################################################
+[1m                             Learning iteration 0/2                             [0m 
+
+                               Run name: go2-smoke-cuda
+                            Total steps: 768 
+                       Steps per second: 143 
+                        Collection time: 4.854s 
+                          Learning time: 0.489s 
+                        Mean value loss: 0.0082
+                    Mean surrogate loss: -0.0110
+                      Mean entropy loss: 17.0264
+                            Mean reward: -0.12
+                    Mean episode length: 16.45
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0028
+      Mean episode rew_tracking_ang_vel: 0.0013
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0017
+           Mean episode rew_action_rate: -0.0010
+    Mean episode rew_similar_to_default: -0.0013
+--------------------------------------------------------------------------------
+                         Iteration time: 5.34s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:00:05
+
+################################################################################
+[1m                             Learning iteration 1/2                             [0m 
+
+                               Run name: go2-smoke-cuda
+                            Total steps: 1536 
+                       Steps per second: 3226 
+                        Collection time: 0.134s 
+                          Learning time: 0.104s 
+                        Mean value loss: 0.0031
+                    Mean surrogate loss: -0.0283
+                      Mean entropy loss: 17.0276
+                            Mean reward: -0.13
+                    Mean episode length: 18.89
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0020
+             Mean episode rew_lin_vel_z: -0.0047
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0017
+    Mean episode rew_similar_to_default: -0.0024
+--------------------------------------------------------------------------------
+                         Iteration time: 0.24s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:00:00
+

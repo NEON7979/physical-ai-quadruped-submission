@@ -1,0 +1,27 @@
+diff --git a/examples/locomotion/go2_env.py b/examples/locomotion/go2_env.py
+index caef313..a114de5 100644
+--- a/examples/locomotion/go2_env.py
++++ b/examples/locomotion/go2_env.py
+@@ -13,7 +13,7 @@ def gs_rand(lower, upper, batch_shape):
+ 
+ 
+ class Go2Env:
+-    def __init__(self, num_envs, env_cfg, obs_cfg, reward_cfg, command_cfg, show_viewer=False):
++    def __init__(self, num_envs, env_cfg, obs_cfg, reward_cfg, command_cfg, show_viewer=False, *, record_video=False):
+         self.num_envs: int = num_envs
+         self.num_actions = env_cfg["num_actions"]
+         self.cfg = env_cfg
+@@ -71,6 +71,13 @@ class Go2Env:
+             ),
+         )
+ 
++        self.camera = None
++        if record_video:
++            self.camera = self.scene.add_camera(
++                res=(960, 540), pos=(-0.65, -1.6, 0.72), lookat=(0.25, 0.0, 0.27), fov=42
++            )
++            self.camera.follow_entity(self.robot, fixed_axis=(None, None, 0.72), fix_orientation=True)
++
+         self.scene.build(n_envs=num_envs)
+ 
+         # names to indices

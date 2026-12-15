@@ -1,0 +1,49 @@
+{
+  "checkpoint": "logs/go2-flat/model_100.pt",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "evaluation_seed": 1,
+  "terrain": {
+    "kind": "slope",
+    "slope_deg": 5.0,
+    "rough_amplitude_m": 0.02,
+    "seed": 1
+  },
+  "terrain_grid_m": 0.1,
+  "terrain_bounds_xy_m": [
+    [
+      -3.0,
+      18.0
+    ],
+    [
+      -5.0,
+      5.0
+    ]
+  ],
+  "terrain_edge_margin_m": 0.6,
+  "rough_wavelength_m": null,
+  "max_collision_pairs": 64,
+  "tilt_limits_deg": [
+    10,
+    10
+  ],
+  "duration_s": 20.04,
+  "steps": 1002,
+  "command_body_vx_m_s": 0.5,
+  "mean_body_vx_m_s": 0.22285099260567193,
+  "mean_body_vx_error_m_s": -0.2771490073943281,
+  "body_vx_mae_m_s": 0.2771490073943281,
+  "steady_mean_body_vx_m_s": 0.229699563565285,
+  "forward_world_x_m": 4.430203437804138,
+  "mean_world_vx_m_s_including_reset_time": 0.2210680358185698,
+  "mean_terrain_forward_v_m_s": 0.221543332404243,
+  "max_abs_roll_deg": 3.678208827972412,
+  "max_abs_pitch_deg": 3.0517516136169434,
+  "max_abs_terrain_relative_roll_deg": 3.666856288909912,
+  "max_abs_terrain_relative_pitch_deg": 7.763019561767578,
+  "resets": 1,
+  "timeouts": 1,
+  "falls_by_tilt_limit": 0,
+  "other_resets": 0,
+  "terrain_edge_resets": 0,
+  "scene_error_resets": 0
+}

@@ -1,0 +1,2559 @@
+[38;5;226m[Genesis] [23:15:29] [WARNING] Mesh is not watertight. Falling back to convex hull for estimating inertial properties.[0m
+[38;5;226m[Genesis] [23:15:29] [WARNING] Mesh is not watertight. Skipping the refinement of its SDF grid to its walls.[0m
+[38;5;226m[Genesis] [23:15:30] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=45, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Could not find git repository in $HOME/projects/physical-ai-quadruped-genesis/.venv/lib/python3.12/site-packages/rsl_rl/__init__.py. Skipping.
+################################################################################
+[1m                            Learning iteration 0/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 98304 
+                       Steps per second: 31294 
+                        Collection time: 2.447s 
+                          Learning time: 0.694s 
+                        Mean value loss: 0.0088
+                    Mean surrogate loss: -0.0035
+                      Mean entropy loss: 17.0426
+                            Mean reward: -0.20
+                    Mean episode length: 21.99
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0028
+      Mean episode rew_tracking_ang_vel: 0.0019
+             Mean episode rew_lin_vel_z: -0.0045
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0014
+    Mean episode rew_similar_to_default: -0.0017
+--------------------------------------------------------------------------------
+                         Iteration time: 3.14s
+                           Time elapsed: 0:00:03
+                                    ETA: 0:05:14
+
+################################################################################
+[1m                            Learning iteration 1/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 196608 
+                       Steps per second: 274695 
+                        Collection time: 0.210s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.0014
+                    Mean surrogate loss: -0.0082
+                      Mean entropy loss: 17.0347
+                            Mean reward: -0.21
+                    Mean episode length: 27.79
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0040
+      Mean episode rew_tracking_ang_vel: 0.0034
+             Mean episode rew_lin_vel_z: -0.0062
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0030
+    Mean episode rew_similar_to_default: -0.0048
+--------------------------------------------------------------------------------
+                         Iteration time: 0.36s
+                           Time elapsed: 0:00:03
+                                    ETA: 0:02:53
+
+################################################################################
+[1m                            Learning iteration 2/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 294912 
+                       Steps per second: 223836 
+                        Collection time: 0.284s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0013
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: 17.0126
+                            Mean reward: -0.18
+                    Mean episode length: 23.96
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0035
+             Mean episode rew_lin_vel_z: -0.0061
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0031
+    Mean episode rew_similar_to_default: -0.0048
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:03
+                                    ETA: 0:02:08
+
+################################################################################
+[1m                            Learning iteration 3/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 393216 
+                       Steps per second: 246777 
+                        Collection time: 0.253s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0012
+                    Mean surrogate loss: -0.0093
+                      Mean entropy loss: 17.0044
+                            Mean reward: -0.18
+                    Mean episode length: 26.53
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0034
+             Mean episode rew_lin_vel_z: -0.0058
+           Mean episode rew_base_height: -0.0036
+           Mean episode rew_action_rate: -0.0029
+    Mean episode rew_similar_to_default: -0.0044
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:01:45
+
+################################################################################
+[1m                            Learning iteration 4/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 491520 
+                       Steps per second: 234191 
+                        Collection time: 0.250s 
+                          Learning time: 0.169s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0121
+                      Mean entropy loss: 17.0038
+                            Mean reward: -0.14
+                    Mean episode length: 21.99
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0046
+      Mean episode rew_tracking_ang_vel: 0.0032
+             Mean episode rew_lin_vel_z: -0.0055
+           Mean episode rew_base_height: -0.0033
+           Mean episode rew_action_rate: -0.0027
+    Mean episode rew_similar_to_default: -0.0039
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:01:31
+
+################################################################################
+[1m                            Learning iteration 5/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 589824 
+                       Steps per second: 236099 
+                        Collection time: 0.269s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.0010
+                    Mean surrogate loss: -0.0131
+                      Mean entropy loss: 16.9917
+                            Mean reward: -0.13
+                    Mean episode length: 20.83
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0030
+             Mean episode rew_lin_vel_z: -0.0053
+           Mean episode rew_base_height: -0.0031
+           Mean episode rew_action_rate: -0.0024
+    Mean episode rew_similar_to_default: -0.0033
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:01:21
+
+################################################################################
+[1m                            Learning iteration 6/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 688128 
+                       Steps per second: 221332 
+                        Collection time: 0.278s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0139
+                      Mean entropy loss: 16.9854
+                            Mean reward: -0.10
+                    Mean episode length: 17.52
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0045
+      Mean episode rew_tracking_ang_vel: 0.0028
+             Mean episode rew_lin_vel_z: -0.0051
+           Mean episode rew_base_height: -0.0030
+           Mean episode rew_action_rate: -0.0022
+    Mean episode rew_similar_to_default: -0.0028
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:01:15
+
+################################################################################
+[1m                            Learning iteration 7/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 786432 
+                       Steps per second: 240408 
+                        Collection time: 0.270s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: 16.9803
+                            Mean reward: -0.09
+                    Mean episode length: 13.84
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0026
+             Mean episode rew_lin_vel_z: -0.0049
+           Mean episode rew_base_height: -0.0028
+           Mean episode rew_action_rate: -0.0019
+    Mean episode rew_similar_to_default: -0.0023
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:01:10
+
+################################################################################
+[1m                            Learning iteration 8/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 884736 
+                       Steps per second: 218634 
+                        Collection time: 0.298s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: 16.9769
+                            Mean reward: -0.08
+                    Mean episode length: 13.56
+                        Mean action std: 1.00
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0023
+             Mean episode rew_lin_vel_z: -0.0048
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0017
+    Mean episode rew_similar_to_default: -0.0019
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:01:06
+
+################################################################################
+[1m                            Learning iteration 9/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 983040 
+                       Steps per second: 241875 
+                        Collection time: 0.231s 
+                          Learning time: 0.176s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 16.9692
+                            Mean reward: -0.08
+                    Mean episode length: 13.04
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0044
+      Mean episode rew_tracking_ang_vel: 0.0022
+             Mean episode rew_lin_vel_z: -0.0045
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0015
+    Mean episode rew_similar_to_default: -0.0017
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:01:02
+
+################################################################################
+[1m                           Learning iteration 10/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1081344 
+                       Steps per second: 242396 
+                        Collection time: 0.238s 
+                          Learning time: 0.167s 
+                        Mean value loss: 0.0003
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: 16.9578
+                            Mean reward: -0.06
+                    Mean episode length: 11.87
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0046
+      Mean episode rew_tracking_ang_vel: 0.0020
+             Mean episode rew_lin_vel_z: -0.0043
+           Mean episode rew_base_height: -0.0026
+           Mean episode rew_action_rate: -0.0014
+    Mean episode rew_similar_to_default: -0.0015
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:00:59
+
+################################################################################
+[1m                           Learning iteration 11/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1179648 
+                       Steps per second: 239320 
+                        Collection time: 0.252s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.0003
+                    Mean surrogate loss: -0.0086
+                      Mean entropy loss: 16.9454
+                            Mean reward: -0.05
+                    Mean episode length: 12.09
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0048
+      Mean episode rew_tracking_ang_vel: 0.0020
+             Mean episode rew_lin_vel_z: -0.0041
+           Mean episode rew_base_height: -0.0026
+           Mean episode rew_action_rate: -0.0013
+    Mean episode rew_similar_to_default: -0.0014
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:00:57
+
+################################################################################
+[1m                           Learning iteration 12/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1277952 
+                       Steps per second: 238827 
+                        Collection time: 0.255s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0003
+                    Mean surrogate loss: -0.0083
+                      Mean entropy loss: 16.9333
+                            Mean reward: -0.04
+                    Mean episode length: 12.55
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0051
+      Mean episode rew_tracking_ang_vel: 0.0019
+             Mean episode rew_lin_vel_z: -0.0039
+           Mean episode rew_base_height: -0.0026
+           Mean episode rew_action_rate: -0.0013
+    Mean episode rew_similar_to_default: -0.0014
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:08
+                                    ETA: 0:00:54
+
+################################################################################
+[1m                           Learning iteration 13/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1376256 
+                       Steps per second: 220084 
+                        Collection time: 0.276s 
+                          Learning time: 0.170s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: 16.9208
+                            Mean reward: -0.03
+                    Mean episode length: 12.35
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0055
+      Mean episode rew_tracking_ang_vel: 0.0019
+             Mean episode rew_lin_vel_z: -0.0038
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0013
+    Mean episode rew_similar_to_default: -0.0015
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:08
+                                    ETA: 0:00:53
+
+################################################################################
+[1m                           Learning iteration 14/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1474560 
+                       Steps per second: 211769 
+                        Collection time: 0.311s 
+                          Learning time: 0.153s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 16.9084
+                            Mean reward: -0.03
+                    Mean episode length: 12.03
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0060
+      Mean episode rew_tracking_ang_vel: 0.0020
+             Mean episode rew_lin_vel_z: -0.0036
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0014
+    Mean episode rew_similar_to_default: -0.0016
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:00:51
+
+################################################################################
+[1m                           Learning iteration 15/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1572864 
+                       Steps per second: 236816 
+                        Collection time: 0.273s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0080
+                      Mean entropy loss: 16.8968
+                            Mean reward: -0.01
+                    Mean episode length: 12.81
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0066
+      Mean episode rew_tracking_ang_vel: 0.0020
+             Mean episode rew_lin_vel_z: -0.0035
+           Mean episode rew_base_height: -0.0027
+           Mean episode rew_action_rate: -0.0014
+    Mean episode rew_similar_to_default: -0.0018
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:00:50
+
+################################################################################
+[1m                           Learning iteration 16/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1671168 
+                       Steps per second: 254656 
+                        Collection time: 0.220s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 16.8864
+                            Mean reward: 0.00
+                    Mean episode length: 13.71
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0074
+      Mean episode rew_tracking_ang_vel: 0.0021
+             Mean episode rew_lin_vel_z: -0.0034
+           Mean episode rew_base_height: -0.0028
+           Mean episode rew_action_rate: -0.0015
+    Mean episode rew_similar_to_default: -0.0020
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:00:48
+
+################################################################################
+[1m                           Learning iteration 17/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1769472 
+                       Steps per second: 233568 
+                        Collection time: 0.275s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0100
+                      Mean entropy loss: 16.8701
+                            Mean reward: 0.02
+                    Mean episode length: 15.32
+                        Mean action std: 0.99
+      Mean episode rew_tracking_lin_vel: 0.0082
+      Mean episode rew_tracking_ang_vel: 0.0022
+             Mean episode rew_lin_vel_z: -0.0034
+           Mean episode rew_base_height: -0.0028
+           Mean episode rew_action_rate: -0.0016
+    Mean episode rew_similar_to_default: -0.0022
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:10
+                                    ETA: 0:00:47
+
+################################################################################
+[1m                           Learning iteration 18/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1867776 
+                       Steps per second: 242085 
+                        Collection time: 0.263s 
+                          Learning time: 0.143s 
+                        Mean value loss: 0.0009
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: 16.8394
+                            Mean reward: 0.02
+                    Mean episode length: 15.00
+                        Mean action std: 0.98
+      Mean episode rew_tracking_lin_vel: 0.0088
+      Mean episode rew_tracking_ang_vel: 0.0023
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0028
+           Mean episode rew_action_rate: -0.0017
+    Mean episode rew_similar_to_default: -0.0023
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:10
+                                    ETA: 0:00:45
+
+################################################################################
+[1m                           Learning iteration 19/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 1966080 
+                       Steps per second: 253606 
+                        Collection time: 0.223s 
+                          Learning time: 0.165s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0119
+                      Mean entropy loss: 16.7929
+                            Mean reward: 0.03
+                    Mean episode length: 16.04
+                        Mean action std: 0.98
+      Mean episode rew_tracking_lin_vel: 0.0098
+      Mean episode rew_tracking_ang_vel: 0.0024
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0029
+           Mean episode rew_action_rate: -0.0018
+    Mean episode rew_similar_to_default: -0.0026
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:00:44
+
+################################################################################
+[1m                           Learning iteration 20/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2064384 
+                       Steps per second: 227363 
+                        Collection time: 0.279s 
+                          Learning time: 0.153s 
+                        Mean value loss: 0.0014
+                    Mean surrogate loss: -0.0102
+                      Mean entropy loss: 16.7540
+                            Mean reward: 0.07
+                    Mean episode length: 18.65
+                        Mean action std: 0.98
+      Mean episode rew_tracking_lin_vel: 0.0111
+      Mean episode rew_tracking_ang_vel: 0.0026
+             Mean episode rew_lin_vel_z: -0.0032
+           Mean episode rew_base_height: -0.0029
+           Mean episode rew_action_rate: -0.0019
+    Mean episode rew_similar_to_default: -0.0030
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:00:43
+
+################################################################################
+[1m                           Learning iteration 21/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2162688 
+                       Steps per second: 227596 
+                        Collection time: 0.269s 
+                          Learning time: 0.163s 
+                        Mean value loss: 0.0016
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 16.7011
+                            Mean reward: 0.07
+                    Mean episode length: 18.43
+                        Mean action std: 0.97
+      Mean episode rew_tracking_lin_vel: 0.0120
+      Mean episode rew_tracking_ang_vel: 0.0027
+             Mean episode rew_lin_vel_z: -0.0032
+           Mean episode rew_base_height: -0.0030
+           Mean episode rew_action_rate: -0.0020
+    Mean episode rew_similar_to_default: -0.0033
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:00:42
+
+################################################################################
+[1m                           Learning iteration 22/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2260992 
+                       Steps per second: 229752 
+                        Collection time: 0.264s 
+                          Learning time: 0.163s 
+                        Mean value loss: 0.0016
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: 16.6416
+                            Mean reward: 0.08
+                    Mean episode length: 19.90
+                        Mean action std: 0.97
+      Mean episode rew_tracking_lin_vel: 0.0130
+      Mean episode rew_tracking_ang_vel: 0.0029
+             Mean episode rew_lin_vel_z: -0.0031
+           Mean episode rew_base_height: -0.0030
+           Mean episode rew_action_rate: -0.0022
+    Mean episode rew_similar_to_default: -0.0036
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:12
+                                    ETA: 0:00:41
+
+################################################################################
+[1m                           Learning iteration 23/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2359296 
+                       Steps per second: 234201 
+                        Collection time: 0.280s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0015
+                    Mean surrogate loss: -0.0050
+                      Mean entropy loss: 16.5697
+                            Mean reward: 0.10
+                    Mean episode length: 20.85
+                        Mean action std: 0.96
+      Mean episode rew_tracking_lin_vel: 0.0141
+      Mean episode rew_tracking_ang_vel: 0.0030
+             Mean episode rew_lin_vel_z: -0.0031
+           Mean episode rew_base_height: -0.0031
+           Mean episode rew_action_rate: -0.0023
+    Mean episode rew_similar_to_default: -0.0040
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:12
+                                    ETA: 0:00:40
+
+################################################################################
+[1m                           Learning iteration 24/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2457600 
+                       Steps per second: 225477 
+                        Collection time: 0.284s 
+                          Learning time: 0.152s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0018
+                      Mean entropy loss: 16.4841
+                            Mean reward: 0.12
+                    Mean episode length: 22.41
+                        Mean action std: 0.95
+      Mean episode rew_tracking_lin_vel: 0.0154
+      Mean episode rew_tracking_ang_vel: 0.0033
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0032
+           Mean episode rew_action_rate: -0.0024
+    Mean episode rew_similar_to_default: -0.0044
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:40
+
+################################################################################
+[1m                           Learning iteration 25/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2555904 
+                       Steps per second: 237141 
+                        Collection time: 0.257s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0030
+                      Mean entropy loss: 16.4319
+                            Mean reward: 0.11
+                    Mean episode length: 22.71
+                        Mean action std: 0.95
+      Mean episode rew_tracking_lin_vel: 0.0163
+      Mean episode rew_tracking_ang_vel: 0.0035
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0032
+           Mean episode rew_action_rate: -0.0026
+    Mean episode rew_similar_to_default: -0.0048
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:39
+
+################################################################################
+[1m                           Learning iteration 26/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2654208 
+                       Steps per second: 280828 
+                        Collection time: 0.177s 
+                          Learning time: 0.173s 
+                        Mean value loss: 0.0014
+                    Mean surrogate loss: -0.0028
+                      Mean entropy loss: 16.3595
+                            Mean reward: 0.14
+                    Mean episode length: 25.34
+                        Mean action std: 0.94
+      Mean episode rew_tracking_lin_vel: 0.0174
+      Mean episode rew_tracking_ang_vel: 0.0037
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0033
+           Mean episode rew_action_rate: -0.0027
+    Mean episode rew_similar_to_default: -0.0052
+--------------------------------------------------------------------------------
+                         Iteration time: 0.35s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:38
+
+################################################################################
+[1m                           Learning iteration 27/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2752512 
+                       Steps per second: -449803 
+                        Collection time: -0.360s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0013
+                    Mean surrogate loss: -0.0025
+                      Mean entropy loss: 16.2946
+                            Mean reward: 0.17
+                    Mean episode length: 27.42
+                        Mean action std: 0.94
+      Mean episode rew_tracking_lin_vel: 0.0180
+      Mean episode rew_tracking_ang_vel: 0.0038
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0034
+           Mean episode rew_action_rate: -0.0028
+    Mean episode rew_similar_to_default: -0.0054
+--------------------------------------------------------------------------------
+                         Iteration time: -0.22s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:35
+
+################################################################################
+[1m                           Learning iteration 28/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2850816 
+                       Steps per second: 307873 
+                        Collection time: 0.182s 
+                          Learning time: 0.137s 
+                        Mean value loss: 0.0012
+                    Mean surrogate loss: -0.0047
+                      Mean entropy loss: 16.2335
+                            Mean reward: 0.17
+                    Mean episode length: 26.80
+                        Mean action std: 0.93
+      Mean episode rew_tracking_lin_vel: 0.0192
+      Mean episode rew_tracking_ang_vel: 0.0040
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0034
+           Mean episode rew_action_rate: -0.0029
+    Mean episode rew_similar_to_default: -0.0058
+--------------------------------------------------------------------------------
+                         Iteration time: 0.32s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:34
+
+################################################################################
+[1m                           Learning iteration 29/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 2949120 
+                       Steps per second: 254399 
+                        Collection time: 0.242s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0043
+                      Mean entropy loss: 16.1495
+                            Mean reward: 0.19
+                    Mean episode length: 30.81
+                        Mean action std: 0.93
+      Mean episode rew_tracking_lin_vel: 0.0211
+      Mean episode rew_tracking_ang_vel: 0.0044
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0035
+           Mean episode rew_action_rate: -0.0032
+    Mean episode rew_similar_to_default: -0.0065
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:34
+
+################################################################################
+[1m                           Learning iteration 30/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3047424 
+                       Steps per second: 191796 
+                        Collection time: 0.317s 
+                          Learning time: 0.195s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0046
+                      Mean entropy loss: 16.0766
+                            Mean reward: 0.20
+                    Mean episode length: 31.00
+                        Mean action std: 0.92
+      Mean episode rew_tracking_lin_vel: 0.0220
+      Mean episode rew_tracking_ang_vel: 0.0047
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0036
+           Mean episode rew_action_rate: -0.0033
+    Mean episode rew_similar_to_default: -0.0069
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:33
+
+################################################################################
+[1m                           Learning iteration 31/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3145728 
+                       Steps per second: 213378 
+                        Collection time: 0.279s 
+                          Learning time: 0.181s 
+                        Mean value loss: 0.0010
+                    Mean surrogate loss: -0.0051
+                      Mean entropy loss: 15.9926
+                            Mean reward: 0.22
+                    Mean episode length: 32.56
+                        Mean action std: 0.91
+      Mean episode rew_tracking_lin_vel: 0.0230
+      Mean episode rew_tracking_ang_vel: 0.0049
+             Mean episode rew_lin_vel_z: -0.0028
+           Mean episode rew_base_height: -0.0037
+           Mean episode rew_action_rate: -0.0034
+    Mean episode rew_similar_to_default: -0.0073
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:15
+                                    ETA: 0:00:33
+
+################################################################################
+[1m                           Learning iteration 32/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3244032 
+                       Steps per second: 218044 
+                        Collection time: 0.318s 
+                          Learning time: 0.133s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0033
+                      Mean entropy loss: 15.9166
+                            Mean reward: 0.24
+                    Mean episode length: 36.01
+                        Mean action std: 0.91
+      Mean episode rew_tracking_lin_vel: 0.0244
+      Mean episode rew_tracking_ang_vel: 0.0054
+             Mean episode rew_lin_vel_z: -0.0028
+           Mean episode rew_base_height: -0.0038
+           Mean episode rew_action_rate: -0.0037
+    Mean episode rew_similar_to_default: -0.0079
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:15
+                                    ETA: 0:00:32
+
+################################################################################
+[1m                           Learning iteration 33/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3342336 
+                       Steps per second: 239375 
+                        Collection time: 0.225s 
+                          Learning time: 0.186s 
+                        Mean value loss: 0.0010
+                    Mean surrogate loss: -0.0039
+                      Mean entropy loss: 15.8431
+                            Mean reward: 0.26
+                    Mean episode length: 36.43
+                        Mean action std: 0.90
+      Mean episode rew_tracking_lin_vel: 0.0258
+      Mean episode rew_tracking_ang_vel: 0.0058
+             Mean episode rew_lin_vel_z: -0.0028
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0038
+    Mean episode rew_similar_to_default: -0.0084
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:16
+                                    ETA: 0:00:32
+
+################################################################################
+[1m                           Learning iteration 34/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3440640 
+                       Steps per second: 220809 
+                        Collection time: 0.300s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.0009
+                    Mean surrogate loss: -0.0039
+                      Mean entropy loss: 15.7459
+                            Mean reward: 0.26
+                    Mean episode length: 37.57
+                        Mean action std: 0.90
+      Mean episode rew_tracking_lin_vel: 0.0267
+      Mean episode rew_tracking_ang_vel: 0.0060
+             Mean episode rew_lin_vel_z: -0.0028
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0039
+    Mean episode rew_similar_to_default: -0.0089
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:16
+                                    ETA: 0:00:31
+
+################################################################################
+[1m                           Learning iteration 35/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3538944 
+                       Steps per second: 239175 
+                        Collection time: 0.246s 
+                          Learning time: 0.165s 
+                        Mean value loss: 0.0009
+                    Mean surrogate loss: -0.0003
+                      Mean entropy loss: 15.6476
+                            Mean reward: 0.28
+                    Mean episode length: 39.06
+                        Mean action std: 0.89
+      Mean episode rew_tracking_lin_vel: 0.0273
+      Mean episode rew_tracking_ang_vel: 0.0062
+             Mean episode rew_lin_vel_z: -0.0028
+           Mean episode rew_base_height: -0.0041
+           Mean episode rew_action_rate: -0.0039
+    Mean episode rew_similar_to_default: -0.0092
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:17
+                                    ETA: 0:00:30
+
+################################################################################
+[1m                           Learning iteration 36/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3637248 
+                       Steps per second: 280823 
+                        Collection time: 0.210s 
+                          Learning time: 0.141s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0028
+                      Mean entropy loss: 15.5823
+                            Mean reward: 0.28
+                    Mean episode length: 38.25
+                        Mean action std: 0.88
+      Mean episode rew_tracking_lin_vel: 0.0279
+      Mean episode rew_tracking_ang_vel: 0.0063
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0041
+           Mean episode rew_action_rate: -0.0039
+    Mean episode rew_similar_to_default: -0.0095
+--------------------------------------------------------------------------------
+                         Iteration time: 0.35s
+                           Time elapsed: 0:00:17
+                                    ETA: 0:00:30
+
+################################################################################
+[1m                           Learning iteration 37/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3735552 
+                       Steps per second: 260503 
+                        Collection time: 0.219s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 15.4833
+                            Mean reward: 0.30
+                    Mean episode length: 43.01
+                        Mean action std: 0.88
+      Mean episode rew_tracking_lin_vel: 0.0288
+      Mean episode rew_tracking_ang_vel: 0.0066
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0041
+           Mean episode rew_action_rate: -0.0040
+    Mean episode rew_similar_to_default: -0.0099
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:17
+                                    ETA: 0:00:29
+
+################################################################################
+[1m                           Learning iteration 38/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3833856 
+                       Steps per second: 244660 
+                        Collection time: 0.205s 
+                          Learning time: 0.197s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0004
+                      Mean entropy loss: 15.3917
+                            Mean reward: 0.33
+                    Mean episode length: 45.58
+                        Mean action std: 0.87
+      Mean episode rew_tracking_lin_vel: 0.0299
+      Mean episode rew_tracking_ang_vel: 0.0069
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0041
+           Mean episode rew_action_rate: -0.0041
+    Mean episode rew_similar_to_default: -0.0103
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:18
+                                    ETA: 0:00:29
+
+################################################################################
+[1m                           Learning iteration 39/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 3932160 
+                       Steps per second: 181136 
+                        Collection time: 0.362s 
+                          Learning time: 0.181s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0031
+                      Mean entropy loss: 15.3295
+                            Mean reward: 0.32
+                    Mean episode length: 43.07
+                        Mean action std: 0.87
+      Mean episode rew_tracking_lin_vel: 0.0307
+      Mean episode rew_tracking_ang_vel: 0.0072
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0041
+           Mean episode rew_action_rate: -0.0042
+    Mean episode rew_similar_to_default: -0.0106
+--------------------------------------------------------------------------------
+                         Iteration time: 0.54s
+                           Time elapsed: 0:00:18
+                                    ETA: 0:00:28
+
+################################################################################
+[1m                           Learning iteration 40/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4030464 
+                       Steps per second: 335753 
+                        Collection time: 0.156s 
+                          Learning time: 0.136s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0015
+                      Mean entropy loss: 15.2382
+                            Mean reward: 0.33
+                    Mean episode length: 43.84
+                        Mean action std: 0.86
+      Mean episode rew_tracking_lin_vel: 0.0313
+      Mean episode rew_tracking_ang_vel: 0.0073
+             Mean episode rew_lin_vel_z: -0.0029
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0042
+    Mean episode rew_similar_to_default: -0.0107
+--------------------------------------------------------------------------------
+                         Iteration time: 0.29s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:00:27
+
+################################################################################
+[1m                           Learning iteration 41/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4128768 
+                       Steps per second: 284412 
+                        Collection time: 0.191s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0043
+                      Mean entropy loss: 15.1814
+                            Mean reward: 0.35
+                    Mean episode length: 44.75
+                        Mean action std: 0.86
+      Mean episode rew_tracking_lin_vel: 0.0323
+      Mean episode rew_tracking_ang_vel: 0.0077
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0043
+    Mean episode rew_similar_to_default: -0.0110
+--------------------------------------------------------------------------------
+                         Iteration time: 0.35s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:00:27
+
+################################################################################
+[1m                           Learning iteration 42/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4227072 
+                       Steps per second: 200417 
+                        Collection time: 0.323s 
+                          Learning time: 0.167s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 15.0839
+                            Mean reward: 0.39
+                    Mean episode length: 49.31
+                        Mean action std: 0.85
+      Mean episode rew_tracking_lin_vel: 0.0334
+      Mean episode rew_tracking_ang_vel: 0.0080
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0044
+    Mean episode rew_similar_to_default: -0.0113
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:00:26
+
+################################################################################
+[1m                           Learning iteration 43/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4325376 
+                       Steps per second: 273594 
+                        Collection time: 0.214s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0026
+                      Mean entropy loss: 15.0194
+                            Mean reward: 0.40
+                    Mean episode length: 50.41
+                        Mean action std: 0.84
+      Mean episode rew_tracking_lin_vel: 0.0346
+      Mean episode rew_tracking_ang_vel: 0.0084
+             Mean episode rew_lin_vel_z: -0.0030
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0046
+    Mean episode rew_similar_to_default: -0.0118
+--------------------------------------------------------------------------------
+                         Iteration time: 0.36s
+                           Time elapsed: 0:00:20
+                                    ETA: 0:00:26
+
+################################################################################
+[1m                           Learning iteration 44/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4423680 
+                       Steps per second: 307045 
+                        Collection time: 0.181s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0041
+                      Mean entropy loss: 14.9266
+                            Mean reward: 0.42
+                    Mean episode length: 52.48
+                        Mean action std: 0.84
+      Mean episode rew_tracking_lin_vel: 0.0355
+      Mean episode rew_tracking_ang_vel: 0.0087
+             Mean episode rew_lin_vel_z: -0.0031
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0046
+    Mean episode rew_similar_to_default: -0.0121
+--------------------------------------------------------------------------------
+                         Iteration time: 0.32s
+                           Time elapsed: 0:00:20
+                                    ETA: 0:00:25
+
+################################################################################
+[1m                           Learning iteration 45/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4521984 
+                       Steps per second: 258650 
+                        Collection time: 0.226s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0031
+                      Mean entropy loss: 14.8266
+                            Mean reward: 0.41
+                    Mean episode length: 50.16
+                        Mean action std: 0.83
+      Mean episode rew_tracking_lin_vel: 0.0366
+      Mean episode rew_tracking_ang_vel: 0.0090
+             Mean episode rew_lin_vel_z: -0.0031
+           Mean episode rew_base_height: -0.0038
+           Mean episode rew_action_rate: -0.0047
+    Mean episode rew_similar_to_default: -0.0125
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:20
+                                    ETA: 0:00:25
+
+################################################################################
+[1m                           Learning iteration 46/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4620288 
+                       Steps per second: 240976 
+                        Collection time: 0.258s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 14.7475
+                            Mean reward: 0.45
+                    Mean episode length: 55.12
+                        Mean action std: 0.83
+      Mean episode rew_tracking_lin_vel: 0.0373
+      Mean episode rew_tracking_ang_vel: 0.0092
+             Mean episode rew_lin_vel_z: -0.0032
+           Mean episode rew_base_height: -0.0038
+           Mean episode rew_action_rate: -0.0047
+    Mean episode rew_similar_to_default: -0.0129
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:21
+                                    ETA: 0:00:24
+
+################################################################################
+[1m                           Learning iteration 47/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4718592 
+                       Steps per second: 285994 
+                        Collection time: 0.190s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0035
+                      Mean entropy loss: 14.6679
+                            Mean reward: 0.48
+                    Mean episode length: 57.39
+                        Mean action std: 0.82
+      Mean episode rew_tracking_lin_vel: 0.0389
+      Mean episode rew_tracking_ang_vel: 0.0097
+             Mean episode rew_lin_vel_z: -0.0032
+           Mean episode rew_base_height: -0.0038
+           Mean episode rew_action_rate: -0.0049
+    Mean episode rew_similar_to_default: -0.0135
+--------------------------------------------------------------------------------
+                         Iteration time: 0.34s
+                           Time elapsed: 0:00:21
+                                    ETA: 0:00:24
+
+################################################################################
+[1m                           Learning iteration 48/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4816896 
+                       Steps per second: 248479 
+                        Collection time: 0.240s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0047
+                      Mean entropy loss: 14.5953
+                            Mean reward: 0.50
+                    Mean episode length: 62.08
+                        Mean action std: 0.82
+      Mean episode rew_tracking_lin_vel: 0.0397
+      Mean episode rew_tracking_ang_vel: 0.0099
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0037
+           Mean episode rew_action_rate: -0.0049
+    Mean episode rew_similar_to_default: -0.0138
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:22
+                                    ETA: 0:00:23
+
+################################################################################
+[1m                           Learning iteration 49/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 4915200 
+                       Steps per second: 227778 
+                        Collection time: 0.263s 
+                          Learning time: 0.169s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0060
+                      Mean entropy loss: 14.5389
+                            Mean reward: 0.50
+                    Mean episode length: 60.19
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.0408
+      Mean episode rew_tracking_ang_vel: 0.0102
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0037
+           Mean episode rew_action_rate: -0.0050
+    Mean episode rew_similar_to_default: -0.0143
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:22
+                                    ETA: 0:00:23
+
+################################################################################
+[1m                           Learning iteration 50/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5013504 
+                       Steps per second: 193603 
+                        Collection time: 0.353s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 14.4703
+                            Mean reward: 0.53
+                    Mean episode length: 64.64
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.0420
+      Mean episode rew_tracking_ang_vel: 0.0106
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0037
+           Mean episode rew_action_rate: -0.0051
+    Mean episode rew_similar_to_default: -0.0147
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:00:22
+
+################################################################################
+[1m                           Learning iteration 51/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5111808 
+                       Steps per second: 214451 
+                        Collection time: 0.307s 
+                          Learning time: 0.152s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0061
+                      Mean entropy loss: 14.4056
+                            Mean reward: 0.56
+                    Mean episode length: 68.57
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.0430
+      Mean episode rew_tracking_ang_vel: 0.0111
+             Mean episode rew_lin_vel_z: -0.0033
+           Mean episode rew_base_height: -0.0037
+           Mean episode rew_action_rate: -0.0052
+    Mean episode rew_similar_to_default: -0.0150
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:00:22
+
+################################################################################
+[1m                           Learning iteration 52/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5210112 
+                       Steps per second: 243917 
+                        Collection time: 0.241s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0063
+                      Mean entropy loss: 14.3298
+                            Mean reward: 0.61
+                    Mean episode length: 73.97
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.0453
+      Mean episode rew_tracking_ang_vel: 0.0120
+             Mean episode rew_lin_vel_z: -0.0034
+           Mean episode rew_base_height: -0.0038
+           Mean episode rew_action_rate: -0.0056
+    Mean episode rew_similar_to_default: -0.0160
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:00:21
+
+################################################################################
+[1m                           Learning iteration 53/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5308416 
+                       Steps per second: 246378 
+                        Collection time: 0.241s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0051
+                      Mean entropy loss: 14.2450
+                            Mean reward: 0.64
+                    Mean episode length: 80.23
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.0478
+      Mean episode rew_tracking_ang_vel: 0.0130
+             Mean episode rew_lin_vel_z: -0.0034
+           Mean episode rew_base_height: -0.0039
+           Mean episode rew_action_rate: -0.0060
+    Mean episode rew_similar_to_default: -0.0171
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:24
+                                    ETA: 0:00:21
+
+################################################################################
+[1m                           Learning iteration 54/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5406720 
+                       Steps per second: 213455 
+                        Collection time: 0.305s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0004
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 14.1740
+                            Mean reward: 0.70
+                    Mean episode length: 87.96
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.0512
+      Mean episode rew_tracking_ang_vel: 0.0143
+             Mean episode rew_lin_vel_z: -0.0036
+           Mean episode rew_base_height: -0.0040
+           Mean episode rew_action_rate: -0.0065
+    Mean episode rew_similar_to_default: -0.0186
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:24
+                                    ETA: 0:00:20
+
+################################################################################
+[1m                           Learning iteration 55/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5505024 
+                       Steps per second: 259999 
+                        Collection time: 0.209s 
+                          Learning time: 0.169s 
+                        Mean value loss: 0.0005
+                    Mean surrogate loss: -0.0067
+                      Mean entropy loss: 14.1053
+                            Mean reward: 0.69
+                    Mean episode length: 89.39
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0541
+      Mean episode rew_tracking_ang_vel: 0.0156
+             Mean episode rew_lin_vel_z: -0.0036
+           Mean episode rew_base_height: -0.0042
+           Mean episode rew_action_rate: -0.0070
+    Mean episode rew_similar_to_default: -0.0199
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:25
+                                    ETA: 0:00:20
+
+################################################################################
+[1m                           Learning iteration 56/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5603328 
+                       Steps per second: 250002 
+                        Collection time: 0.237s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0006
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 14.0574
+                            Mean reward: 0.78
+                    Mean episode length: 104.04
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0578
+      Mean episode rew_tracking_ang_vel: 0.0172
+             Mean episode rew_lin_vel_z: -0.0037
+           Mean episode rew_base_height: -0.0044
+           Mean episode rew_action_rate: -0.0077
+    Mean episode rew_similar_to_default: -0.0218
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:25
+                                    ETA: 0:00:19
+
+################################################################################
+[1m                           Learning iteration 57/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5701632 
+                       Steps per second: 187568 
+                        Collection time: 0.346s 
+                          Learning time: 0.178s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0021
+                      Mean entropy loss: 14.0150
+                            Mean reward: 0.81
+                    Mean episode length: 110.10
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0601
+      Mean episode rew_tracking_ang_vel: 0.0183
+             Mean episode rew_lin_vel_z: -0.0038
+           Mean episode rew_base_height: -0.0046
+           Mean episode rew_action_rate: -0.0081
+    Mean episode rew_similar_to_default: -0.0225
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:26
+                                    ETA: 0:00:19
+
+################################################################################
+[1m                           Learning iteration 58/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5799936 
+                       Steps per second: 177018 
+                        Collection time: 0.383s 
+                          Learning time: 0.172s 
+                        Mean value loss: 0.0007
+                    Mean surrogate loss: -0.0053
+                      Mean entropy loss: 13.9877
+                            Mean reward: 0.91
+                    Mean episode length: 126.11
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0657
+      Mean episode rew_tracking_ang_vel: 0.0208
+             Mean episode rew_lin_vel_z: -0.0037
+           Mean episode rew_base_height: -0.0050
+           Mean episode rew_action_rate: -0.0091
+    Mean episode rew_similar_to_default: -0.0251
+--------------------------------------------------------------------------------
+                         Iteration time: 0.56s
+                           Time elapsed: 0:00:26
+                                    ETA: 0:00:18
+
+################################################################################
+[1m                           Learning iteration 59/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5898240 
+                       Steps per second: 253702 
+                        Collection time: 0.205s 
+                          Learning time: 0.182s 
+                        Mean value loss: 0.0008
+                    Mean surrogate loss: -0.0051
+                      Mean entropy loss: 13.9552
+                            Mean reward: 0.97
+                    Mean episode length: 138.68
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0691
+      Mean episode rew_tracking_ang_vel: 0.0224
+             Mean episode rew_lin_vel_z: -0.0038
+           Mean episode rew_base_height: -0.0052
+           Mean episode rew_action_rate: -0.0097
+    Mean episode rew_similar_to_default: -0.0266
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:27
+                                    ETA: 0:00:18
+
+################################################################################
+[1m                           Learning iteration 60/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 5996544 
+                       Steps per second: 251107 
+                        Collection time: 0.224s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0009
+                    Mean surrogate loss: -0.0048
+                      Mean entropy loss: 13.9418
+                            Mean reward: 0.94
+                    Mean episode length: 132.73
+                        Mean action std: 0.77
+      Mean episode rew_tracking_lin_vel: 0.0712
+      Mean episode rew_tracking_ang_vel: 0.0232
+             Mean episode rew_lin_vel_z: -0.0039
+           Mean episode rew_base_height: -0.0053
+           Mean episode rew_action_rate: -0.0101
+    Mean episode rew_similar_to_default: -0.0274
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:27
+                                    ETA: 0:00:17
+
+################################################################################
+[1m                           Learning iteration 61/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6094848 
+                       Steps per second: 169338 
+                        Collection time: 0.402s 
+                          Learning time: 0.179s 
+                        Mean value loss: 0.0010
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 13.9173
+                            Mean reward: 1.07
+                    Mean episode length: 155.40
+                        Mean action std: 0.77
+      Mean episode rew_tracking_lin_vel: 0.0763
+      Mean episode rew_tracking_ang_vel: 0.0259
+             Mean episode rew_lin_vel_z: -0.0040
+           Mean episode rew_base_height: -0.0057
+           Mean episode rew_action_rate: -0.0112
+    Mean episode rew_similar_to_default: -0.0299
+--------------------------------------------------------------------------------
+                         Iteration time: 0.58s
+                           Time elapsed: 0:00:28
+                                    ETA: 0:00:17
+
+################################################################################
+[1m                           Learning iteration 62/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6193152 
+                       Steps per second: 184477 
+                        Collection time: 0.347s 
+                          Learning time: 0.186s 
+                        Mean value loss: 0.0017
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 13.9050
+                            Mean reward: 0.90
+                    Mean episode length: 146.45
+                        Mean action std: 0.77
+      Mean episode rew_tracking_lin_vel: 0.0688
+      Mean episode rew_tracking_ang_vel: 0.0240
+             Mean episode rew_lin_vel_z: -0.0040
+           Mean episode rew_base_height: -0.0055
+           Mean episode rew_action_rate: -0.0106
+    Mean episode rew_similar_to_default: -0.0286
+--------------------------------------------------------------------------------
+                         Iteration time: 0.53s
+                           Time elapsed: 0:00:28
+                                    ETA: 0:00:17
+
+################################################################################
+[1m                           Learning iteration 63/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6291456 
+                       Steps per second: 208787 
+                        Collection time: 0.281s 
+                          Learning time: 0.190s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0013
+                      Mean entropy loss: 13.9178
+                            Mean reward: 0.96
+                    Mean episode length: 154.44
+                        Mean action std: 0.77
+      Mean episode rew_tracking_lin_vel: 0.0751
+      Mean episode rew_tracking_ang_vel: 0.0267
+             Mean episode rew_lin_vel_z: -0.0041
+           Mean episode rew_base_height: -0.0056
+           Mean episode rew_action_rate: -0.0118
+    Mean episode rew_similar_to_default: -0.0307
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:00:16
+
+################################################################################
+[1m                           Learning iteration 64/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6389760 
+                       Steps per second: 223258 
+                        Collection time: 0.285s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 13.9336
+                            Mean reward: 1.17
+                    Mean episode length: 189.61
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0858
+      Mean episode rew_tracking_ang_vel: 0.0313
+             Mean episode rew_lin_vel_z: -0.0043
+           Mean episode rew_base_height: -0.0061
+           Mean episode rew_action_rate: -0.0136
+    Mean episode rew_similar_to_default: -0.0352
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:00:16
+
+################################################################################
+[1m                           Learning iteration 65/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6488064 
+                       Steps per second: 289716 
+                        Collection time: 0.177s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0043
+                      Mean entropy loss: 13.9621
+                            Mean reward: 1.22
+                    Mean episode length: 196.37
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0879
+      Mean episode rew_tracking_ang_vel: 0.0315
+             Mean episode rew_lin_vel_z: -0.0046
+           Mean episode rew_base_height: -0.0063
+           Mean episode rew_action_rate: -0.0139
+    Mean episode rew_similar_to_default: -0.0358
+--------------------------------------------------------------------------------
+                         Iteration time: 0.34s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:00:15
+
+################################################################################
+[1m                           Learning iteration 66/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6586368 
+                       Steps per second: 231242 
+                        Collection time: 0.261s 
+                          Learning time: 0.164s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 13.9910
+                            Mean reward: 1.39
+                    Mean episode length: 222.38
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.0974
+      Mean episode rew_tracking_ang_vel: 0.0350
+             Mean episode rew_lin_vel_z: -0.0047
+           Mean episode rew_base_height: -0.0065
+           Mean episode rew_action_rate: -0.0155
+    Mean episode rew_similar_to_default: -0.0397
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:30
+                                    ETA: 0:00:15
+
+################################################################################
+[1m                           Learning iteration 67/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6684672 
+                       Steps per second: 265532 
+                        Collection time: 0.219s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 14.0088
+                            Mean reward: 1.50
+                    Mean episode length: 231.64
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.1102
+      Mean episode rew_tracking_ang_vel: 0.0403
+             Mean episode rew_lin_vel_z: -0.0048
+           Mean episode rew_base_height: -0.0065
+           Mean episode rew_action_rate: -0.0177
+    Mean episode rew_similar_to_default: -0.0444
+--------------------------------------------------------------------------------
+                         Iteration time: 0.37s
+                           Time elapsed: 0:00:30
+                                    ETA: 0:00:14
+
+################################################################################
+[1m                           Learning iteration 68/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6782976 
+                       Steps per second: 227701 
+                        Collection time: 0.268s 
+                          Learning time: 0.163s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0027
+                      Mean entropy loss: 14.0172
+                            Mean reward: 1.62
+                    Mean episode length: 244.88
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.1146
+      Mean episode rew_tracking_ang_vel: 0.0409
+             Mean episode rew_lin_vel_z: -0.0049
+           Mean episode rew_base_height: -0.0063
+           Mean episode rew_action_rate: -0.0179
+    Mean episode rew_similar_to_default: -0.0453
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:00:14
+
+################################################################################
+[1m                           Learning iteration 69/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6881280 
+                       Steps per second: 258038 
+                        Collection time: 0.224s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0023
+                      Mean entropy loss: 14.0368
+                            Mean reward: 1.84
+                    Mean episode length: 270.85
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.1291
+      Mean episode rew_tracking_ang_vel: 0.0458
+             Mean episode rew_lin_vel_z: -0.0051
+           Mean episode rew_base_height: -0.0065
+           Mean episode rew_action_rate: -0.0199
+    Mean episode rew_similar_to_default: -0.0505
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:00:13
+
+################################################################################
+[1m                           Learning iteration 70/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 6979584 
+                       Steps per second: 227365 
+                        Collection time: 0.266s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0031
+                      Mean entropy loss: 14.0741
+                            Mean reward: 2.17
+                    Mean episode length: 308.77
+                        Mean action std: 0.78
+      Mean episode rew_tracking_lin_vel: 0.1413
+      Mean episode rew_tracking_ang_vel: 0.0496
+             Mean episode rew_lin_vel_z: -0.0050
+           Mean episode rew_base_height: -0.0067
+           Mean episode rew_action_rate: -0.0215
+    Mean episode rew_similar_to_default: -0.0535
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:00:13
+
+################################################################################
+[1m                           Learning iteration 71/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7077888 
+                       Steps per second: 208958 
+                        Collection time: 0.303s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0030
+                    Mean surrogate loss: -0.0039
+                      Mean entropy loss: 14.0986
+                            Mean reward: 2.39
+                    Mean episode length: 342.21
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.1534
+      Mean episode rew_tracking_ang_vel: 0.0547
+             Mean episode rew_lin_vel_z: -0.0053
+           Mean episode rew_base_height: -0.0067
+           Mean episode rew_action_rate: -0.0237
+    Mean episode rew_similar_to_default: -0.0588
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:32
+                                    ETA: 0:00:13
+
+################################################################################
+[1m                           Learning iteration 72/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7176192 
+                       Steps per second: 291290 
+                        Collection time: 0.186s 
+                          Learning time: 0.152s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0030
+                      Mean entropy loss: 14.1286
+                            Mean reward: 2.39
+                    Mean episode length: 335.29
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.1542
+      Mean episode rew_tracking_ang_vel: 0.0535
+             Mean episode rew_lin_vel_z: -0.0053
+           Mean episode rew_base_height: -0.0064
+           Mean episode rew_action_rate: -0.0233
+    Mean episode rew_similar_to_default: -0.0581
+--------------------------------------------------------------------------------
+                         Iteration time: 0.34s
+                           Time elapsed: 0:00:32
+                                    ETA: 0:00:12
+
+################################################################################
+[1m                           Learning iteration 73/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7274496 
+                       Steps per second: 225352 
+                        Collection time: 0.282s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0037
+                    Mean surrogate loss: -0.0017
+                      Mean entropy loss: 14.1640
+                            Mean reward: 2.27
+                    Mean episode length: 305.28
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.1580
+      Mean episode rew_tracking_ang_vel: 0.0539
+             Mean episode rew_lin_vel_z: -0.0053
+           Mean episode rew_base_height: -0.0063
+           Mean episode rew_action_rate: -0.0237
+    Mean episode rew_similar_to_default: -0.0597
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:33
+                                    ETA: 0:00:12
+
+################################################################################
+[1m                           Learning iteration 74/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7372800 
+                       Steps per second: 235133 
+                        Collection time: 0.259s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.0042
+                    Mean surrogate loss: -0.0029
+                      Mean entropy loss: 14.1927
+                            Mean reward: 2.53
+                    Mean episode length: 335.01
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.1649
+      Mean episode rew_tracking_ang_vel: 0.0546
+             Mean episode rew_lin_vel_z: -0.0055
+           Mean episode rew_base_height: -0.0065
+           Mean episode rew_action_rate: -0.0241
+    Mean episode rew_similar_to_default: -0.0614
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:33
+                                    ETA: 0:00:11
+
+################################################################################
+[1m                           Learning iteration 75/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7471104 
+                       Steps per second: 257563 
+                        Collection time: 0.244s 
+                          Learning time: 0.138s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0024
+                      Mean entropy loss: 14.2340
+                            Mean reward: 2.43
+                    Mean episode length: 319.51
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.1674
+      Mean episode rew_tracking_ang_vel: 0.0540
+             Mean episode rew_lin_vel_z: -0.0058
+           Mean episode rew_base_height: -0.0062
+           Mean episode rew_action_rate: -0.0241
+    Mean episode rew_similar_to_default: -0.0620
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:33
+                                    ETA: 0:00:11
+
+################################################################################
+[1m                           Learning iteration 76/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7569408 
+                       Steps per second: 232793 
+                        Collection time: 0.285s 
+                          Learning time: 0.137s 
+                        Mean value loss: 0.0053
+                    Mean surrogate loss: -0.0017
+                      Mean entropy loss: 14.2880
+                            Mean reward: 2.86
+                    Mean episode length: 372.63
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.1922
+      Mean episode rew_tracking_ang_vel: 0.0619
+             Mean episode rew_lin_vel_z: -0.0061
+           Mean episode rew_base_height: -0.0070
+           Mean episode rew_action_rate: -0.0275
+    Mean episode rew_similar_to_default: -0.0706
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:34
+                                    ETA: 0:00:10
+
+################################################################################
+[1m                           Learning iteration 77/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7667712 
+                       Steps per second: 199123 
+                        Collection time: 0.341s 
+                          Learning time: 0.153s 
+                        Mean value loss: 0.0060
+                    Mean surrogate loss: -0.0034
+                      Mean entropy loss: 14.3104
+                            Mean reward: 2.79
+                    Mean episode length: 355.70
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.1957
+      Mean episode rew_tracking_ang_vel: 0.0617
+             Mean episode rew_lin_vel_z: -0.0062
+           Mean episode rew_base_height: -0.0072
+           Mean episode rew_action_rate: -0.0277
+    Mean episode rew_similar_to_default: -0.0708
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:34
+                                    ETA: 0:00:10
+
+################################################################################
+[1m                           Learning iteration 78/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7766016 
+                       Steps per second: 303497 
+                        Collection time: 0.181s 
+                          Learning time: 0.143s 
+                        Mean value loss: 0.0060
+                    Mean surrogate loss: -0.0042
+                      Mean entropy loss: 14.3308
+                            Mean reward: 2.77
+                    Mean episode length: 336.86
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.1940
+      Mean episode rew_tracking_ang_vel: 0.0588
+             Mean episode rew_lin_vel_z: -0.0064
+           Mean episode rew_base_height: -0.0072
+           Mean episode rew_action_rate: -0.0267
+    Mean episode rew_similar_to_default: -0.0692
+--------------------------------------------------------------------------------
+                         Iteration time: 0.32s
+                           Time elapsed: 0:00:35
+                                    ETA: 0:00:09
+
+################################################################################
+[1m                           Learning iteration 79/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7864320 
+                       Steps per second: 259861 
+                        Collection time: 0.234s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0067
+                    Mean surrogate loss: -0.0025
+                      Mean entropy loss: 14.3485
+                            Mean reward: 3.18
+                    Mean episode length: 376.16
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.2054
+      Mean episode rew_tracking_ang_vel: 0.0601
+             Mean episode rew_lin_vel_z: -0.0067
+           Mean episode rew_base_height: -0.0073
+           Mean episode rew_action_rate: -0.0276
+    Mean episode rew_similar_to_default: -0.0717
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:35
+                                    ETA: 0:00:09
+
+################################################################################
+[1m                           Learning iteration 80/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 7962624 
+                       Steps per second: 214668 
+                        Collection time: 0.318s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0063
+                    Mean surrogate loss: -0.0046
+                      Mean entropy loss: 14.3578
+                            Mean reward: 3.45
+                    Mean episode length: 407.59
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.2320
+      Mean episode rew_tracking_ang_vel: 0.0675
+             Mean episode rew_lin_vel_z: -0.0074
+           Mean episode rew_base_height: -0.0077
+           Mean episode rew_action_rate: -0.0310
+    Mean episode rew_similar_to_default: -0.0815
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:35
+                                    ETA: 0:00:08
+
+################################################################################
+[1m                           Learning iteration 81/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8060928 
+                       Steps per second: 286086 
+                        Collection time: 0.207s 
+                          Learning time: 0.137s 
+                        Mean value loss: 0.0061
+                    Mean surrogate loss: -0.0008
+                      Mean entropy loss: 14.3670
+                            Mean reward: 3.45
+                    Mean episode length: 395.24
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.2286
+      Mean episode rew_tracking_ang_vel: 0.0651
+             Mean episode rew_lin_vel_z: -0.0074
+           Mean episode rew_base_height: -0.0080
+           Mean episode rew_action_rate: -0.0301
+    Mean episode rew_similar_to_default: -0.0779
+--------------------------------------------------------------------------------
+                         Iteration time: 0.34s
+                           Time elapsed: 0:00:36
+                                    ETA: 0:00:08
+
+################################################################################
+[1m                           Learning iteration 82/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8159232 
+                       Steps per second: 196309 
+                        Collection time: 0.309s 
+                          Learning time: 0.192s 
+                        Mean value loss: 0.0058
+                    Mean surrogate loss: -0.0035
+                      Mean entropy loss: 14.3998
+                            Mean reward: 3.62
+                    Mean episode length: 410.83
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2393
+      Mean episode rew_tracking_ang_vel: 0.0667
+             Mean episode rew_lin_vel_z: -0.0077
+           Mean episode rew_base_height: -0.0083
+           Mean episode rew_action_rate: -0.0311
+    Mean episode rew_similar_to_default: -0.0799
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:36
+                                    ETA: 0:00:07
+
+################################################################################
+[1m                           Learning iteration 83/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8257536 
+                       Steps per second: 220863 
+                        Collection time: 0.248s 
+                          Learning time: 0.197s 
+                        Mean value loss: 0.0049
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 14.4237
+                            Mean reward: 3.79
+                    Mean episode length: 417.83
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2582
+      Mean episode rew_tracking_ang_vel: 0.0690
+             Mean episode rew_lin_vel_z: -0.0079
+           Mean episode rew_base_height: -0.0079
+           Mean episode rew_action_rate: -0.0324
+    Mean episode rew_similar_to_default: -0.0836
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:37
+                                    ETA: 0:00:07
+
+################################################################################
+[1m                           Learning iteration 84/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8355840 
+                       Steps per second: 172893 
+                        Collection time: 0.418s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0045
+                    Mean surrogate loss: -0.0046
+                      Mean entropy loss: 14.4343
+                            Mean reward: 4.38
+                    Mean episode length: 471.80
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2850
+      Mean episode rew_tracking_ang_vel: 0.0755
+             Mean episode rew_lin_vel_z: -0.0087
+           Mean episode rew_base_height: -0.0094
+           Mean episode rew_action_rate: -0.0355
+    Mean episode rew_similar_to_default: -0.0929
+--------------------------------------------------------------------------------
+                         Iteration time: 0.57s
+                           Time elapsed: 0:00:37
+                                    ETA: 0:00:07
+
+################################################################################
+[1m                           Learning iteration 85/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8454144 
+                       Steps per second: 184114 
+                        Collection time: 0.368s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0026
+                      Mean entropy loss: 14.4437
+                            Mean reward: 4.29
+                    Mean episode length: 459.86
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2605
+      Mean episode rew_tracking_ang_vel: 0.0674
+             Mean episode rew_lin_vel_z: -0.0079
+           Mean episode rew_base_height: -0.0081
+           Mean episode rew_action_rate: -0.0323
+    Mean episode rew_similar_to_default: -0.0816
+--------------------------------------------------------------------------------
+                         Iteration time: 0.53s
+                           Time elapsed: 0:00:38
+                                    ETA: 0:00:06
+
+################################################################################
+[1m                           Learning iteration 86/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8552448 
+                       Steps per second: 197136 
+                        Collection time: 0.301s 
+                          Learning time: 0.198s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0018
+                      Mean entropy loss: 14.4431
+                            Mean reward: 4.39
+                    Mean episode length: 454.17
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2387
+      Mean episode rew_tracking_ang_vel: 0.0628
+             Mean episode rew_lin_vel_z: -0.0070
+           Mean episode rew_base_height: -0.0071
+           Mean episode rew_action_rate: -0.0300
+    Mean episode rew_similar_to_default: -0.0744
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:38
+                                    ETA: 0:00:06
+
+################################################################################
+[1m                           Learning iteration 87/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8650752 
+                       Steps per second: 190361 
+                        Collection time: 0.344s 
+                          Learning time: 0.173s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0034
+                      Mean entropy loss: 14.4295
+                            Mean reward: 4.49
+                    Mean episode length: 449.38
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.1701
+      Mean episode rew_tracking_ang_vel: 0.0383
+             Mean episode rew_lin_vel_z: -0.0055
+           Mean episode rew_base_height: -0.0052
+           Mean episode rew_action_rate: -0.0192
+    Mean episode rew_similar_to_default: -0.0474
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:39
+                                    ETA: 0:00:05
+
+################################################################################
+[1m                           Learning iteration 88/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8749056 
+                       Steps per second: 229421 
+                        Collection time: 0.274s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.0031
+                    Mean surrogate loss: -0.0020
+                      Mean entropy loss: 14.4118
+                            Mean reward: 4.76
+                    Mean episode length: 473.81
+                        Mean action std: 0.81
+      Mean episode rew_tracking_lin_vel: 0.2559
+      Mean episode rew_tracking_ang_vel: 0.0644
+             Mean episode rew_lin_vel_z: -0.0075
+           Mean episode rew_base_height: -0.0071
+           Mean episode rew_action_rate: -0.0313
+    Mean episode rew_similar_to_default: -0.0777
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:39
+                                    ETA: 0:00:05
+
+################################################################################
+[1m                           Learning iteration 89/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8847360 
+                       Steps per second: 266297 
+                        Collection time: 0.204s 
+                          Learning time: 0.165s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0034
+                      Mean entropy loss: 14.3912
+                            Mean reward: 5.01
+                    Mean episode length: 493.25
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.2365
+      Mean episode rew_tracking_ang_vel: 0.0564
+             Mean episode rew_lin_vel_z: -0.0071
+           Mean episode rew_base_height: -0.0074
+           Mean episode rew_action_rate: -0.0282
+    Mean episode rew_similar_to_default: -0.0681
+--------------------------------------------------------------------------------
+                         Iteration time: 0.37s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:00:04
+
+################################################################################
+[1m                           Learning iteration 90/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 8945664 
+                       Steps per second: 246534 
+                        Collection time: 0.237s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0018
+                      Mean entropy loss: 14.3687
+                            Mean reward: 5.46
+                    Mean episode length: 536.00
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.2153
+      Mean episode rew_tracking_ang_vel: 0.0523
+             Mean episode rew_lin_vel_z: -0.0060
+           Mean episode rew_base_height: -0.0061
+           Mean episode rew_action_rate: -0.0255
+    Mean episode rew_similar_to_default: -0.0613
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:00:04
+
+################################################################################
+[1m                           Learning iteration 91/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9043968 
+                       Steps per second: 225087 
+                        Collection time: 0.269s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0014
+                      Mean entropy loss: 14.3630
+                            Mean reward: 5.94
+                    Mean episode length: 577.26
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.3426
+      Mean episode rew_tracking_ang_vel: 0.0839
+             Mean episode rew_lin_vel_z: -0.0094
+           Mean episode rew_base_height: -0.0097
+           Mean episode rew_action_rate: -0.0410
+    Mean episode rew_similar_to_default: -0.0987
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:00:04
+
+################################################################################
+[1m                           Learning iteration 92/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9142272 
+                       Steps per second: 269281 
+                        Collection time: 0.211s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0014
+                      Mean entropy loss: 14.3571
+                            Mean reward: 6.82
+                    Mean episode length: 674.69
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.3681
+      Mean episode rew_tracking_ang_vel: 0.0941
+             Mean episode rew_lin_vel_z: -0.0099
+           Mean episode rew_base_height: -0.0102
+           Mean episode rew_action_rate: -0.0459
+    Mean episode rew_similar_to_default: -0.1122
+--------------------------------------------------------------------------------
+                         Iteration time: 0.37s
+                           Time elapsed: 0:00:41
+                                    ETA: 0:00:03
+
+################################################################################
+[1m                           Learning iteration 93/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9240576 
+                       Steps per second: 254964 
+                        Collection time: 0.219s 
+                          Learning time: 0.167s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0020
+                      Mean entropy loss: 14.3387
+                            Mean reward: 8.47
+                    Mean episode length: 857.41
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.5769
+      Mean episode rew_tracking_ang_vel: 0.1515
+             Mean episode rew_lin_vel_z: -0.0144
+           Mean episode rew_base_height: -0.0158
+           Mean episode rew_action_rate: -0.0724
+    Mean episode rew_similar_to_default: -0.1760
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:41
+                                    ETA: 0:00:03
+
+################################################################################
+[1m                           Learning iteration 94/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9338880 
+                       Steps per second: 301753 
+                        Collection time: 0.200s 
+                          Learning time: 0.126s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0020
+                      Mean entropy loss: 14.3344
+                            Mean reward: 9.56
+                    Mean episode length: 955.52
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.5985
+      Mean episode rew_tracking_ang_vel: 0.1553
+             Mean episode rew_lin_vel_z: -0.0148
+           Mean episode rew_base_height: -0.0161
+           Mean episode rew_action_rate: -0.0741
+    Mean episode rew_similar_to_default: -0.1788
+--------------------------------------------------------------------------------
+                         Iteration time: 0.33s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:00:02
+
+################################################################################
+[1m                           Learning iteration 95/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9437184 
+                       Steps per second: 257399 
+                        Collection time: 0.226s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0027
+                      Mean entropy loss: 14.3314
+                            Mean reward: 9.87
+                    Mean episode length: 965.18
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.6175
+      Mean episode rew_tracking_ang_vel: 0.1578
+             Mean episode rew_lin_vel_z: -0.0152
+           Mean episode rew_base_height: -0.0155
+           Mean episode rew_action_rate: -0.0759
+    Mean episode rew_similar_to_default: -0.1815
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:00:02
+
+################################################################################
+[1m                           Learning iteration 96/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9535488 
+                       Steps per second: 200149 
+                        Collection time: 0.329s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.0014
+                    Mean surrogate loss: -0.0018
+                      Mean entropy loss: 14.3017
+                            Mean reward: 10.21
+                    Mean episode length: 982.19
+                        Mean action std: 0.80
+      Mean episode rew_tracking_lin_vel: 0.6433
+      Mean episode rew_tracking_ang_vel: 0.1612
+             Mean episode rew_lin_vel_z: -0.0157
+           Mean episode rew_base_height: -0.0154
+           Mean episode rew_action_rate: -0.0778
+    Mean episode rew_similar_to_default: -0.1870
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:00:01
+
+################################################################################
+[1m                           Learning iteration 97/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9633792 
+                       Steps per second: 274854 
+                        Collection time: 0.202s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0011
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 14.2531
+                            Mean reward: 10.49
+                    Mean episode length: 982.02
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.6584
+      Mean episode rew_tracking_ang_vel: 0.1620
+             Mean episode rew_lin_vel_z: -0.0162
+           Mean episode rew_base_height: -0.0153
+           Mean episode rew_action_rate: -0.0784
+    Mean episode rew_similar_to_default: -0.1875
+--------------------------------------------------------------------------------
+                         Iteration time: 0.36s
+                           Time elapsed: 0:00:43
+                                    ETA: 0:00:01
+
+################################################################################
+[1m                           Learning iteration 98/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9732096 
+                       Steps per second: 210061 
+                        Collection time: 0.304s 
+                          Learning time: 0.164s 
+                        Mean value loss: 0.0013
+                    Mean surrogate loss: -0.0031
+                      Mean entropy loss: 14.2014
+                            Mean reward: 10.68
+                    Mean episode length: 985.70
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.6709
+      Mean episode rew_tracking_ang_vel: 0.1609
+             Mean episode rew_lin_vel_z: -0.0163
+           Mean episode rew_base_height: -0.0149
+           Mean episode rew_action_rate: -0.0786
+    Mean episode rew_similar_to_default: -0.1878
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:43
+                                    ETA: 0:00:00
+
+################################################################################
+[1m                           Learning iteration 99/101                            [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9830400 
+                       Steps per second: 235863 
+                        Collection time: 0.260s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0015
+                    Mean surrogate loss: -0.0015
+                      Mean entropy loss: 14.1563
+                            Mean reward: 10.71
+                    Mean episode length: 964.42
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.6667
+      Mean episode rew_tracking_ang_vel: 0.1576
+             Mean episode rew_lin_vel_z: -0.0161
+           Mean episode rew_base_height: -0.0140
+           Mean episode rew_action_rate: -0.0771
+    Mean episode rew_similar_to_default: -0.1828
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:44
+                                    ETA: 0:00:00
+
+################################################################################
+[1m                           Learning iteration 100/101                           [0m 
+
+                               Run name: go2-fixed-slope5-n4096-i101-s1-20261214-231520
+                            Total steps: 9928704 
+                       Steps per second: 219517 
+                        Collection time: 0.284s 
+                          Learning time: 0.164s 
+                        Mean value loss: 0.0015
+                    Mean surrogate loss: -0.0008
+                      Mean entropy loss: 14.1433
+                            Mean reward: 11.23
+                    Mean episode length: 989.42
+                        Mean action std: 0.79
+      Mean episode rew_tracking_lin_vel: 0.6918
+      Mean episode rew_tracking_ang_vel: 0.1589
+             Mean episode rew_lin_vel_z: -0.0168
+           Mean episode rew_base_height: -0.0144
+           Mean episode rew_action_rate: -0.0784
+    Mean episode rew_similar_to_default: -0.1854
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:44
+                                    ETA: 0:00:00
+

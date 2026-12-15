@@ -1,0 +1,328 @@
+diff --git a/examples/locomotion/go2_env.py b/examples/locomotion/go2_env.py
+index caef313..d8dd543 100644
+--- a/examples/locomotion/go2_env.py
++++ b/examples/locomotion/go2_env.py
+@@ -6,6 +6,8 @@ from tensordict import TensorDict
+ import genesis as gs
+ from genesis.utils.geom import quat_to_xyz, transform_by_quat, inv_quat, transform_quat_by_quat
+ 
++from go2_terrain import TerrainConfig
++
+ 
+ def gs_rand(lower, upper, batch_shape):
+     assert lower.shape == upper.shape
+@@ -13,7 +15,10 @@ def gs_rand(lower, upper, batch_shape):
+ 
+ 
+ class Go2Env:
+-    def __init__(self, num_envs, env_cfg, obs_cfg, reward_cfg, command_cfg, show_viewer=False):
++    def __init__(
++        self, num_envs, env_cfg, obs_cfg, reward_cfg, command_cfg, show_viewer=False, *,
++        record_video=False, collect_step_state=False,
++    ):
+         self.num_envs: int = num_envs
+         self.num_actions = env_cfg["num_actions"]
+         self.cfg = env_cfg
+@@ -24,13 +29,16 @@ class Go2Env:
+         self.dt = 0.02  # control frequency on real robot is 50hz
+         self.max_episode_length = math.ceil(env_cfg["episode_length_s"] / self.dt)
+ 
++        self.terrain = TerrainConfig(**env_cfg.get("terrain", {}))
++        self.collect_step_state = collect_step_state
++        self.max_collision_pairs = env_cfg.get("max_collision_pairs", 64)
+         self.env_cfg = env_cfg
+         self.obs_cfg = obs_cfg
+         self.reward_cfg = reward_cfg
+         self.command_cfg = command_cfg
+ 
+         self.obs_scales: dict[str, float] = obs_cfg["obs_scales"]
+-        self.reward_scales: dict[str, float] = reward_cfg["reward_scales"]
++        self.reward_scales: dict[str, float] = reward_cfg["reward_scales"].copy()
+ 
+         self.scene = gs.Scene(
+             sim_options=gs.options.SimOptions(
+@@ -39,9 +47,8 @@ class Go2Env:
+             ),
+             rigid_options=gs.options.RigidOptions(
+                 enable_self_collision=False,
+-                # For this locomotion policy, there are usually no more than 20 collision pairs. Setting a low value
+-                # can save memory. Violating this condition will raise an exception.
+-                max_collision_pairs=20,
++                # Use the same candidate-pair capacity for plane and heightfield comparisons.
++                max_collision_pairs=self.max_collision_pairs,
+                 tolerance=1e-5,
+             ),
+             vis_options=gs.options.VisOptions(
+@@ -55,13 +62,7 @@ class Go2Env:
+             show_viewer=show_viewer,
+         )
+ 
+-        # add plain
+-        self.scene.add_entity(
+-            gs.morphs.URDF(
+-                file="urdf/plane/plane.urdf",
+-                fixed=True,
+-            )
+-        )
++        self.ground = self.scene.add_entity(self.terrain.morph())
+ 
+         self.robot = self.scene.add_entity(
+             gs.morphs.URDF(
+@@ -71,6 +72,13 @@ class Go2Env:
+             ),
+         )
+ 
++        self.camera = None
++        if record_video:
++            self.camera = self.scene.add_camera(
++                res=(960, 540), pos=(-0.65, -1.6, 0.72), lookat=(0.25, 0.0, 0.27), fov=42
++            )
++            self.camera.follow_entity(self.robot, fix_orientation=True)
++
+         self.scene.build(n_envs=num_envs)
+ 
+         # names to indices
+@@ -92,6 +100,19 @@ class Go2Env:
+         self.init_base_pos = torch.tensor(self.env_cfg["base_init_pos"], dtype=gs.tc_float, device=gs.device)
+         self.init_base_quat = torch.tensor(self.env_cfg["base_init_quat"], dtype=gs.tc_float, device=gs.device)
+         self.inv_base_init_quat = inv_quat(self.init_base_quat)
++        if self.terrain.kind != "flat":
++            self.terrain_min_xy = self.init_base_pos.new_tensor((self.terrain.x_bounds[0], self.terrain.y_bounds[0]))
++            self.terrain_max_xy = self.init_base_pos.new_tensor((self.terrain.x_bounds[1], self.terrain.y_bounds[1]))
++            ground_height = self.ground.get_terrain_height(self.init_base_pos[:2])[0]
++            if not torch.isfinite(ground_height) or self._outside_terrain(self.init_base_pos[:2]):
++                raise ValueError("Initial Go2 position is outside the usable terrain.")
++            self.init_base_pos[2] += ground_height
++
++        # A +X uphill surface corresponds to a negative rotation around world Y.
++        half_angle = -self.terrain.slope_rad / 2.0
++        slope_quat = self.init_base_quat.new_tensor((math.cos(half_angle), 0.0, math.sin(half_angle), 0.0))
++        reference_quat = transform_quat_by_quat(self.init_base_quat, slope_quat)
++        self.inv_terrain_reference_quat = inv_quat(reference_quat)
+         self.init_dof_pos = torch.tensor(
+             [self.env_cfg["default_joint_angles"][joint.name] for joint in self.robot.joints[1:]],
+             dtype=gs.tc_float,
+@@ -152,6 +173,19 @@ class Go2Env:
+         else:
+             torch.where(envs_idx[:, None], commands, self.commands, out=self.commands)
+ 
++    def _outside_terrain(self, xy):
++        if self.terrain.kind == "flat":
++            return torch.zeros_like(xy[..., 0], dtype=torch.bool)
++        margin = self.terrain.edge_margin_m
++        return ((xy < self.terrain_min_xy + margin) | (xy > self.terrain_max_xy - margin)).any(dim=-1)
++
++    def _ground_height(self, xy):
++        if self.terrain.kind == "flat":
++            return torch.zeros_like(xy[:, 0])
++        # Keep the height reward finite if an environment crosses the physical edge in one step.
++        xy = xy.clamp(self.terrain_min_xy, self.terrain_max_xy)
++        return self.ground.get_terrain_height(xy[:, None, :]).squeeze(1)
++
+     def step(self, actions):
+         self.actions = torch.clip(actions, -self.env_cfg["clip_actions"], self.env_cfg["clip_actions"])
+         exec_actions = self.last_actions if self.simulate_action_latency else self.actions
+@@ -167,12 +201,16 @@ class Go2Env:
+             transform_quat_by_quat(self.inv_base_init_quat, self.base_quat), rpy=True, degrees=True
+         )
+         inv_base_quat = inv_quat(self.base_quat)
+-        self.base_lin_vel = transform_by_quat(self.robot.get_vel(), inv_base_quat)
++        world_lin_vel = self.robot.get_vel()
++        self.base_lin_vel = transform_by_quat(world_lin_vel, inv_base_quat)
+         self.base_ang_vel = transform_by_quat(self.robot.get_ang(), inv_base_quat)
+         self.projected_gravity = transform_by_quat(self.global_gravity, inv_base_quat)
+         self.dof_pos = self.robot.get_dofs_position(self.motors_dof_idx)
+         self.dof_vel = self.robot.get_dofs_velocity(self.motors_dof_idx)
+ 
++        ground_height = self._ground_height(self.base_pos[:, :2])
++        self.base_height = self.base_pos[:, 2] - ground_height
++
+         # compute reward
+         self.rew_buf.zero_()
+         for name, reward_func in self.reward_functions.items():
+@@ -183,13 +221,37 @@ class Go2Env:
+         self._resample_commands(self.episode_length_buf % int(self.env_cfg["resampling_time_s"] / self.dt) == 0)
+ 
+         # check termination and reset
+-        self.reset_buf = self.episode_length_buf > self.max_episode_length
+-        self.reset_buf |= torch.abs(self.base_euler[:, 1]) > self.env_cfg["termination_if_pitch_greater_than"]
+-        self.reset_buf |= torch.abs(self.base_euler[:, 0]) > self.env_cfg["termination_if_roll_greater_than"]
+-        self.reset_buf |= self.scene.get_error_envs_mask()
+-
+-        # Compute timeout
+-        self.extras["time_outs"] = (self.episode_length_buf > self.max_episode_length).to(dtype=gs.tc_float)
++        termination_euler = self.base_euler
++        if self.terrain.slope_rad:
++            termination_euler = quat_to_xyz(
++                transform_quat_by_quat(self.base_quat, self.inv_terrain_reference_quat), rpy=True, degrees=True
++            )
++        tilt_limit = (
++            (termination_euler[:, 0].abs() > self.env_cfg["termination_if_roll_greater_than"])
++            | (termination_euler[:, 1].abs() > self.env_cfg["termination_if_pitch_greater_than"])
++        )
++        outside = self._outside_terrain(self.base_pos[:, :2])
++        scene_error = self.scene.get_error_envs_mask()
++        timeout = self.episode_length_buf > self.max_episode_length
++        failure = tilt_limit | outside | scene_error
++        self.reset_buf = failure | timeout
++        self.extras["time_outs"] = (timeout & ~failure).to(dtype=gs.tc_float)
++
++        if self.collect_step_state:
++            # Save physics state before _reset_idx mutates position and velocity buffers.
++            self.extras["step_state"] = {
++                "pos": self.base_pos.clone(),
++                "world_vel": world_lin_vel,
++                "body_vel": self.base_lin_vel.clone(),
++                "world_euler": quat_to_xyz(self.base_quat, rpy=True, degrees=True),
++                "termination_euler": termination_euler,
++                "ground_height": ground_height,
++                "base_height": self.base_height,
++                "tilt_limit": tilt_limit,
++                "outside_terrain": outside,
++                "scene_error": scene_error,
++                "timeout": timeout,
++            }
+ 
+         # Reset environment if necessary
+         self._reset_idx(self.reset_buf)
+@@ -299,4 +361,4 @@ class Go2Env:
+ 
+     def _reward_base_height(self):
+         # Penalize base height away from target
+-        return torch.square(self.base_pos[:, 2] - self.reward_cfg["base_height_target"])
++        return torch.square(self.base_height - self.reward_cfg["base_height_target"])
+diff --git a/examples/locomotion/go2_train.py b/examples/locomotion/go2_train.py
+index 1dc6d95..36b3768 100644
+--- a/examples/locomotion/go2_train.py
++++ b/examples/locomotion/go2_train.py
+@@ -1,7 +1,7 @@
+ import argparse
+ import os
+ import pickle
+-import shutil
++from dataclasses import asdict
+ from importlib import metadata
+ 
+ try:
+@@ -14,6 +14,7 @@ from rsl_rl.runners import OnPolicyRunner
+ import genesis as gs
+ 
+ from go2_env import Go2Env
++from go2_terrain import add_terrain_arguments, terrain_from_args
+ 
+ 
+ def get_train_cfg(exp_name):
+@@ -147,15 +148,22 @@ def main():
+     parser.add_argument("-b", "--num-envs", type=int, default=4096, help="Number of parallel environments")
+     parser.add_argument("--max-iterations", type=int, default=101, help="Number of learning iterations")
+     parser.add_argument("--seed", type=int, default=1, help="Random seed")
++    add_terrain_arguments(parser)
+     args = parser.parse_args()
++    try:
++        terrain = terrain_from_args(args)
++    except ValueError as exc:
++        parser.error(str(exc))
+ 
+     log_dir = f"logs/{args.exp_name}"
+     env_cfg, obs_cfg, reward_cfg, command_cfg = get_cfgs()
+     train_cfg = get_train_cfg(args.exp_name)
++    env_cfg["terrain"] = asdict(terrain)
+ 
+-    if os.path.exists(log_dir):
+-        shutil.rmtree(log_dir)
+-    os.makedirs(log_dir, exist_ok=True)
++    try:
++        os.makedirs(log_dir, exist_ok=False)
++    except FileExistsError:
++        parser.error(f"Run already exists: {log_dir}. Choose a new experiment name.")
+ 
+     with open(f"{log_dir}/cfgs.pkl", "wb") as f:
+         pickle.dump([env_cfg, obs_cfg, reward_cfg, command_cfg, train_cfg], f)
+diff --git a/examples/locomotion/go2_terrain.py b/examples/locomotion/go2_terrain.py
+new file mode 100644
+index 0000000..10798ae
+--- /dev/null
++++ b/examples/locomotion/go2_terrain.py
+@@ -0,0 +1,82 @@
++"""Terrain geometry and command-line parameters for the Go2 environment."""
++
++import math
++from dataclasses import dataclass
++
++import genesis as gs
++import numpy as np
++
++
++@dataclass(frozen=True)
++class TerrainConfig:
++    kind: str = "flat"
++    slope_deg: float = 5.0
++    rough_amplitude_m: float = 0.02
++    seed: int = 1
++
++    # A 20 s walk at 0.5 m/s covers 10 m. Leave room for overshoot and lateral drift.
++    x_bounds = (-3.0, 18.0)
++    y_bounds = (-5.0, 5.0)
++    grid_m = 0.1
++    edge_margin_m = 0.6
++    rough_wavelength_m = (0.85, 1.8)
++
++    def __post_init__(self):
++        if self.kind not in ("flat", "slope", "rough"):
++            raise ValueError(f"Unknown terrain: {self.kind}")
++        if not math.isfinite(self.slope_deg) or not 0 <= self.slope_deg < 45:
++            raise ValueError("Slope angle must be in [0, 45) degrees.")
++        if not math.isfinite(self.rough_amplitude_m) or self.rough_amplitude_m < 0:
++            raise ValueError("Rough terrain amplitude must be finite and nonnegative.")
++        if self.seed < 0:
++            raise ValueError("Terrain seed must be nonnegative.")
++
++    @property
++    def slope_rad(self):
++        return math.radians(self.slope_deg) if self.kind == "slope" else 0.0
++
++    def heights_m(self):
++        x = np.linspace(*self.x_bounds, round((self.x_bounds[1] - self.x_bounds[0]) / self.grid_m) + 1)
++        y = np.linspace(*self.y_bounds, round((self.y_bounds[1] - self.y_bounds[0]) / self.grid_m) + 1)
++        if self.kind == "flat":
++            return np.zeros((x.size, y.size))
++        if self.kind == "slope":
++            return np.broadcast_to(x[:, None] * math.tan(self.slope_rad), (x.size, y.size)).copy()
++
++        rng = np.random.default_rng(self.seed)
++        headings = rng.uniform(0.0, 2.0 * np.pi, size=8)
++        wavelengths = rng.uniform(*self.rough_wavelength_m, size=8)
++        phases = rng.uniform(0.0, 2.0 * np.pi, size=8)
++        distance = x[:, None, None] * np.cos(headings) + y[None, :, None] * np.sin(headings)
++        heights = np.sin(2.0 * np.pi * distance / wavelengths + phases).sum(axis=2)
++        heights -= heights.mean()
++        return heights * (self.rough_amplitude_m / np.abs(heights).max())
++
++    def morph(self):
++        if self.kind == "flat":
++            return gs.morphs.URDF(file="urdf/plane/plane.urdf", fixed=True)
++        return gs.morphs.Terrain(
++            pos=(self.x_bounds[0], self.y_bounds[0], 0.0),
++            height_field=self.heights_m(),
++            horizontal_scale=self.grid_m,
++            vertical_scale=1.0,  # The input grid already stores meters.
++        )
++
++
++def add_terrain_arguments(parser):
++    parser.add_argument("--terrain", choices=("flat", "slope", "rough"), default=None)
++    parser.add_argument("--slope-deg", type=float)
++    parser.add_argument("--rough-amplitude", type=float, metavar="METERS")
++    parser.add_argument("--terrain-seed", type=int)
++
++
++def terrain_from_args(args, saved=None):
++    config = dict(saved or {})
++    overrides = {
++        "kind": args.terrain,
++        "slope_deg": args.slope_deg,
++        "rough_amplitude_m": args.rough_amplitude,
++        "seed": args.terrain_seed,
++    }
++    config.update({key: value for key, value in overrides.items() if value is not None})
++    return TerrainConfig(**config)
